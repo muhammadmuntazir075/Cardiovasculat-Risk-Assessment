@@ -1,0 +1,7 @@
+# Requirements for Cardiovascular Risk Assessment Project
+pandas
+numpy
+matplotlib
+scikit-learn
+seaborn
+jupyter
